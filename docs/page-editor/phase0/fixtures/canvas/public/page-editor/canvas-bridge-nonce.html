@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-phase0-nonce'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>postMessage 桥壳（meta CSP nonce + 内联脚本）</title>
+</head>
+<body data-variant="nonce_meta">
+  <div id="sf-bridge-root"></div>
+  <script nonce="phase0-nonce">
+    (function () {
+      var root = document.getElementById('sf-bridge-root');
+      window.addEventListener('message', function (ev) {
+        var msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'sf:ping') parent.postMessage({ type: 'sf:pong', variant: 'nonce_meta' }, '*');
+        if (msg.type === 'sf:render') {
+          root.innerHTML = msg.html;
+          parent.postMessage({ type: 'sf:rendered', variant: 'nonce_meta', blocks: root.querySelectorAll('[data-sf-block]').length }, '*');
+        }
+        if (msg.type === 'sf:select') {
+          var el = root.querySelector('[data-sf-block="' + msg.block + '"]');
+          if (el) {
+            var old = document.getElementById('sf-bridge-overlay');
+            if (old) old.remove();
+            var r = el.getBoundingClientRect();
+            var ov = document.createElement('div');
+            ov.id = 'sf-bridge-overlay';
+            ov.style.cssText = 'position:absolute;left:' + (r.left + scrollX) + 'px;top:' + (r.top + scrollY) + 'px;width:' + r.width + 'px;height:' + r.height + 'px;border:2px solid rgb(180,83,9);pointer-events:none;box-sizing:border-box;z-index:9999';
+            document.body.appendChild(ov);
+            parent.postMessage({ type: 'sf:selected', variant: 'nonce_meta', block: msg.block, rect: { x: r.x, y: r.y, width: r.width, height: r.height } }, '*');
+          }
+        }
+        if (msg.type === 'sf:selftest') {
+          var h = root.querySelector('[data-sf-block="hero"] h1');
+          if (h) h.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+        }
+      });
+      document.addEventListener('click', function (ev) {
+        var t = ev.target && ev.target.closest ? ev.target.closest('[data-sf-block]') : null;
+        if (t) parent.postMessage({ type: 'sf:click', variant: 'nonce_meta', block: t.getAttribute('data-sf-block') }, '*');
+      });
+      parent.postMessage({ type: 'sf:bridge-ready', variant: 'nonce_meta' }, '*');
+    })();
+  </script>
+</body>
+</html>

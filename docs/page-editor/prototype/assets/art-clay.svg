@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="陶土拱门插画">
+  <defs>
+    <linearGradient id="csky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8e6d3"/>
+      <stop offset="1" stop-color="#e9c3a2"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cf6a37"/>
+      <stop offset="1" stop-color="#96421d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#csky)"/>
+  <circle cx="652" cy="112" r="56" fill="#fff3e0" opacity=".85"/>
+  <path d="M120 520 V262 A 110 110 0 0 1 340 262 V520 Z" fill="url(#arch)"/>
+  <path d="M270 520 V318 A 84 84 0 0 1 438 318 V520 Z" fill="#e7b184"/>
+  <path d="M400 520 V256 A 96 96 0 0 1 592 256 V520 Z" fill="#2f6b5f"/>
+  <path d="M560 520 V368 A 62 62 0 0 1 684 368 V520 Z" fill="#b9572c"/>
+  <path d="M0 498 H800" stroke="#7f3a1b" stroke-width="10" opacity=".55"/>
+</svg>

@@ -1,0 +1,28 @@
+node_modules/
+.siteforge/
+_testhome/
+_testhomes/
+server.*.log
+server.pid
+*.zip
+shots/
+_validate-template.mjs
+_docs_extract.txt
+_docx.txt
+.siteforge-data/
+*.log
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+
+# 本地生成的审查报告（含内部细节，仅本地保留，不进入公开仓库）
+*报告.md
+
+# 本地协作运行时状态（不进入版本库）
+.agent-*/
+
+# 原始本地验证输出（含本机环境信息，仅本地保留，不进入公开仓库）
+docs/page-editor/phase0/evidence/

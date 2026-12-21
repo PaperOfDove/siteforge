@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="纸感几何拼贴插画">
+  <rect width="800" height="520" fill="#f1e7d4"/>
+  <g stroke="#c9b591" stroke-width="1.4" opacity=".65">
+    <path d="M0 86 H800"/><path d="M0 172 H800"/><path d="M0 258 H800"/><path d="M0 344 H800"/><path d="M0 430 H800"/>
+    <path d="M100 0 V520"/><path d="M200 0 V520"/><path d="M300 0 V520"/><path d="M400 0 V520"/><path d="M500 0 V520"/><path d="M600 0 V520"/><path d="M700 0 V520"/>
+  </g>
+  <circle cx="520" cy="205" r="136" fill="#b4552b"/>
+  <circle cx="520" cy="205" r="86" fill="#f1e7d4"/>
+  <rect x="118" y="122" width="196" height="240" fill="#25211c" transform="rotate(-6 216 242)"/>
+  <rect x="152" y="160" width="128" height="26" fill="#f1e7d4" transform="rotate(-6 216 242)"/>
+  <rect x="152" y="204" width="96" height="12" fill="#b4552b" transform="rotate(-6 216 242)"/>
+  <path d="M118 438 H682" stroke="#25211c" stroke-width="10"/>
+  <path d="M118 462 H498" stroke="#b4552b" stroke-width="10"/>
+  <circle cx="672" cy="388" r="26" fill="none" stroke="#25211c" stroke-width="7"/>
+</svg>

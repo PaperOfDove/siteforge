@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="晨雾山峦插画">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e0c6"/>
+      <stop offset="0.55" stop-color="#ecbb92"/>
+      <stop offset="1" stop-color="#cf8353"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff6e6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff6e6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff6e6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#sky)"/>
+  <circle cx="588" cy="146" r="64" fill="#fcecd2" opacity=".92"/>
+  <circle cx="588" cy="146" r="96" fill="#fcecd2" opacity=".22"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round">
+    <path d="M78 108 q30 -18 60 0"/>
+    <path d="M150 80 q24 -14 48 0"/>
+    <path d="M430 96 q22 -13 44 0"/>
+  </g>
+  <path d="M0 328 C 120 286 224 320 334 298 S 560 248 800 300 V520 H0Z" fill="#bf7248" opacity=".78"/>
+  <rect x="0" y="318" width="800" height="34" fill="url(#mist)"/>
+  <path d="M0 392 C 150 342 282 402 432 362 S 664 340 800 382 V520 H0Z" fill="#964f2c" opacity=".9"/>
+  <rect x="0" y="384" width="800" height="26" fill="url(#mist)" opacity=".8"/>
+  <path d="M0 452 C 170 420 304 462 474 432 S 684 432 800 452 V520 H0Z" fill="#5d311d"/>
+  <path d="M0 492 C 200 474 420 496 800 482 V520 H0Z" fill="#3c1e11"/>
+</svg>

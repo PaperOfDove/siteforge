@@ -1,0 +1,27 @@
+{
+  "name": "siteforge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SiteForge · 织站工坊 —— 本地优先的静态博客建站与部署工作台",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node --test",
+    "verify": "node scripts/verify-page-editor.mjs",
+    "perf": "node scripts/perf-page-editor.mjs"
+  },
+  "keywords": [
+    "astro",
+    "blog",
+    "static-site",
+    "deploy",
+    "ssh",
+    "github-pages",
+    "github-actions"
+  ],
+  "license": "MIT"
+}

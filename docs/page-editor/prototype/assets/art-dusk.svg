@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="暮色湖面插画">
+  <defs>
+    <linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3a56"/>
+      <stop offset="0.5" stop-color="#7b5e73"/>
+      <stop offset="0.82" stop-color="#e2955f"/>
+      <stop offset="1" stop-color="#f2bd7f"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0ac6d"/>
+      <stop offset="0.4" stop-color="#9d6a64"/>
+      <stop offset="1" stop-color="#2f3a55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#dsky)"/>
+  <circle cx="420" cy="318" r="58" fill="#ffe1ad" opacity=".95"/>
+  <circle cx="420" cy="318" r="104" fill="#ffd599" opacity=".18"/>
+  <g fill="#fff" opacity=".7">
+    <circle cx="96" cy="70" r="2.4"/><circle cx="168" cy="126" r="1.8"/><circle cx="254" cy="54" r="2"/><circle cx="602" cy="86" r="2.4"/><circle cx="688" cy="140" r="1.6"/><circle cx="732" cy="62" r="2"/>
+  </g>
+  <path d="M0 360 C 120 336 210 352 320 342 S 560 330 800 352 V520 H0Z" fill="#3d3a58" opacity=".85"/>
+  <rect x="0" y="378" width="800" height="142" fill="url(#lake)"/>
+  <g stroke="#ffe2b4" stroke-linecap="round" opacity=".65">
+    <path d="M340 398 h160" stroke-width="5"/>
+    <path d="M362 416 h116" stroke-width="4"/>
+    <path d="M388 434 h64" stroke-width="3"/>
+    <path d="M402 452 h36" stroke-width="2.4"/>
+  </g>
+  <path d="M0 440 C 80 424 170 438 250 448 S 300 470 230 520 H0Z" fill="#232a40"/>
+  <path d="M800 430 C 720 416 640 432 566 446 S 510 476 580 520 H800Z" fill="#1d2337"/>
+</svg>

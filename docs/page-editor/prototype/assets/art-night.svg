@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="夜航星河插画">
+  <defs>
+    <linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1220"/>
+      <stop offset="0.6" stop-color="#1d2b4a"/>
+      <stop offset="1" stop-color="#3a4f7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#nsky)"/>
+  <circle cx="596" cy="132" r="52" fill="#f4e7c3"/>
+  <circle cx="576" cy="122" r="46" fill="#17233c" opacity=".92"/>
+  <g fill="#fff" opacity=".8">
+    <circle cx="104" cy="84" r="2.2"/><circle cx="196" cy="150" r="1.6"/><circle cx="270" cy="66" r="2"/><circle cx="356" cy="132" r="1.7"/><circle cx="446" cy="70" r="2.4"/><circle cx="512" cy="188" r="1.6"/><circle cx="688" cy="86" r="2"/><circle cx="734" cy="196" r="1.8"/><circle cx="160" cy="236" r="1.4"/><circle cx="650" cy="262" r="1.6"/>
+  </g>
+  <path d="M0 392 C 130 356 250 398 380 372 S 620 340 800 386 V520 H0Z" fill="#101827"/>
+  <path d="M0 436 C 160 408 300 446 470 420 S 680 414 800 438 V520 H0Z" fill="#0a101b"/>
+  <g fill="#f0a35e">
+    <path d="M300 420 l10 -24 l10 24 l-10 8 Z"/>
+    <path d="M330 424 l7 -16 l7 16 l-7 6 Z" opacity=".8"/>
+    <circle cx="292" cy="436" r="3"/><circle cx="350" cy="438" r="2.4"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+:root { color-scheme: light; }
+body { margin: 0; padding: 18px; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; background: #faf7f2; color: #292524; }
+h1 { font-size: 20px; margin: 0 0 8px; }
+p { margin: 0 0 12px; color: #57534e; }
+#stage { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+#stage iframe { max-width: 100%; background: #fff; }
+#report { white-space: pre-wrap; word-break: break-word; font-size: 12px; line-height: 1.45; background: #fff; border: 1px solid #e7e5e4; border-radius: 8px; padding: 12px; max-height: 520px; overflow: auto; }

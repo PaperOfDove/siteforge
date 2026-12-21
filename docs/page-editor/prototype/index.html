@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="SiteForge 可视化页面编辑器 · 概念原型 v0.2（非上线功能）：同步需求 v0.2 已确认口径；纯本地演示，不连接真实后端、不发起网络请求。">
+  <title>SiteForge 页面编辑器 · 概念原型（非上线功能）</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b04a17'/%3E%3Crect x='8' y='8' width='7' height='7' rx='1.5' fill='%23fff8ef'/%3E%3Crect x='17' y='8' width='7' height='7' rx='1.5' fill='%23fff8ef' opacity='.6'/%3E%3Crect x='8' y='17' width='16' height='7' rx='1.5' fill='%23fff8ef' opacity='.8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="prototype.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div id="app"></div>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+  <div id="sr-live" class="sr-only" aria-live="polite"></div>
+  <noscript>
+    <div class="noscript">本原型需要启用 JavaScript 才能进行交互演示。所有脚本均为本地文件，不依赖网络。</div>
+  </noscript>
+  <script src="data.js"></script>
+  <script src="render.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

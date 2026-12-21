@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>postMessage 桥壳（meta CSP script-src 'self' + 外部脚本）</title>
+</head>
+<body data-variant="self_meta">
+  <div id="sf-bridge-root"></div>
+  <script src="/js/canvas-bridge-shell.js"></script>
+</body>
+</html>

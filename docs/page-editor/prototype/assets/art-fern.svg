@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="森系蕨叶插画">
+  <defs>
+    <linearGradient id="fsky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2e2"/>
+      <stop offset="1" stop-color="#cdd9bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#fsky)"/>
+  <circle cx="628" cy="126" r="74" fill="#f8f0cf" opacity=".9"/>
+  <g fill="none" stroke="#3f6844" stroke-width="10" stroke-linecap="round">
+    <path d="M180 520 C 190 380 230 260 330 130"/>
+    <path d="M360 520 C 370 420 420 330 500 260"/>
+  </g>
+  <g fill="#4f7a4a">
+    <ellipse cx="228" cy="352" rx="58" ry="18" transform="rotate(-32 228 352)"/>
+    <ellipse cx="284" cy="282" rx="52" ry="16" transform="rotate(-44 284 282)"/>
+    <ellipse cx="334" cy="220" rx="44" ry="14" transform="rotate(-52 334 220)"/>
+    <ellipse cx="392" cy="166" rx="36" ry="12" transform="rotate(-64 392 166)"/>
+    <ellipse cx="176" cy="420" rx="62" ry="18" transform="rotate(-16 176 420)"/>
+  </g>
+  <g fill="#7a9c6a">
+    <ellipse cx="300" cy="372" rx="52" ry="15" transform="rotate(24 300 372)"/>
+    <ellipse cx="352" cy="318" rx="46" ry="14" transform="rotate(18 352 318)"/>
+    <ellipse cx="250" cy="440" rx="58" ry="16" transform="rotate(10 250 440)"/>
+    <ellipse cx="500" cy="330" rx="46" ry="14" transform="rotate(-42 500 330)"/>
+  </g>
+  <path d="M0 486 C 180 470 340 500 800 468 V520 H0Z" fill="#35573c" opacity=".85"/>
+</svg>

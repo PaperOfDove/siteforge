@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>离线 · SiteForge 页面编辑器</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/page-editor/offline.css">
+</head>
+<body class="offline-page">
+  <header class="offline-banner" role="status" aria-live="polite">
+    <strong id="offline-banner-text">离线（仅草稿）；保存/真实预览/模板导入不可用</strong>
+    <span>本页无会话令牌；草稿仅保存到本机 IndexedDB；在线后请重新载入工作台（/）获取新令牌。</span>
+  </header>
+
+  <main class="offline-shell">
+    <h1>SiteForge 页面编辑器</h1>
+    <p class="offline-status" id="offline-status" role="status" aria-live="polite">正在确认离线状态…</p>
+    <p class="offline-detail" id="offline-detail">离线（仅草稿）：可查看最近缓存的页面并编辑源码；草稿仅保存到本机 IndexedDB，不写磁盘、不发令牌、不排队写入。</p>
+    <div id="offline-reconnect" class="offline-reconnect-slot" data-offline-reconnect-slot hidden></div>
+
+    <div class="offline-actions">
+      <button id="offline-reload" type="button">重新载入工作台（/）</button>
+      <button id="offline-health" type="button">检查本机服务</button>
+    </div>
+
+    <section class="offline-drafts" id="offline-drafts" aria-labelledby="offline-drafts-title">
+      <h2 id="offline-drafts-title">离线草稿入口</h2>
+      <p id="offline-phase-note">离线（仅草稿）：从本机 IndexedDB 读取最近页面与草稿，可编辑缓存源码并保存草稿；不会写入站点磁盘。</p>
+      <div id="offline-drafts-root" data-offline-entry="drafts" aria-live="polite"></div>
+    </section>
+
+    <p class="offline-note" id="offline-limits-note">离线能力边界：保存落盘、真实构建预览、模板导入/应用、站点切换与接管锁在离线时不可用；不会排队自动写盘，也不会覆盖磁盘文件。</p>
+  </main>
+
+  <script type="module" src="/page-editor/offline.js"></script>
+</body>
+</html>

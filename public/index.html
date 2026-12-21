@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="siteforge-token" content="__SITEFORGE_TOKEN__" />
+    <meta name="siteforge-version" content="__SITEFORGE_VERSION__" />
+    <meta name="color-scheme" content="light dark" />
+    <title>SiteForge · 织站工坊</title>
+    <meta name="description" content="本地优先的静态博客建站与部署工作台：内容编辑、构建、服务器与 GitHub Pages 部署。" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-256.png" />
+    <link rel="stylesheet" href="/css/app.css" />
+    <script src="/js/theme-init.js"></script>
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div id="app" class="app-shell">
+      <div class="boot-screen">
+        <div class="boot-mark" aria-hidden="true"></div>
+        <p>正在打开工作台…</p>
+      </div>
+    </div>
+    <div id="view-root" hidden></div>
+    <div id="modal-root"></div>
+    <div id="drawer-root"></div>
+    <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+    <div id="job-dock" class="job-dock" hidden></div>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
